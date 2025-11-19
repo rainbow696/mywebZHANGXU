@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>热门推荐详情 - AI工具导航</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #e0f7fa, #bbdefb);
+            padding: 25px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1565c0;
+            margin-bottom: 20px;
+        }
+        
+        .nav {
+            text-align: center;
+            margin-top: 15px;
+        }
+        
+        .nav a {
+            display: inline-block;
+            margin: 0 15px;
+            color: #1976d2;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+        
+        .nav a:hover {
+            background-color: rgba(25, 118, 210, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+        
+        .tool-card {
+            display: flex;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tool-image {
+            flex: 0 0 220px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f5f9ff;
+        }
+        
+        .tool-image img {
+            width: 180px;
+            height: 180px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+        
+        .tool-content {
+            flex: 1;
+            padding: 25px;
+        }
+        
+        .tool-title {
+            font-size: 1.5rem;
+            color: #1976d2;
+            margin-bottom: 15px;
+        }
+        
+        .tool-description {
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        
+        .tool-link {
+            display: inline-block;
+            background: linear-gradient(to right, #2196f3, #1976d2);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        
+        .tool-link:hover {
+            background: linear-gradient(to right, #1976d2, #1565c0);
+            box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #e0f7fa, #bbdefb);
+            padding: 25px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .footer-links {
+            margin: 15px 0;
+        }
+        
+        .footer-links a {
+            color: #1976d2;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: #0d47a1;
+            text-decoration: underline;
+        }
+        
+        .copyright {
+            color: #555;
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>热门推荐详情</h1>
+        <div class="nav">
+            <a href="index.html">返回首页</a>
+            <a href="#hot">热门推荐</a>
+            <a href="index.html#work">AI办公工具</a>
+            <a href="index.html#video">AI视频工具</a>
+            <a href="index.html#search-engine">AI搜索引擎</a>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://www.doubao.com/" target="_blank">
+                    <img src="images/doubao.webp" alt="豆包">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">豆包</h2>
+                <p class="tool-description">
+                    豆包是字节跳动推出的大模型AI助手，基于豆包大模型打造，具备强大的多模态理解能力和生成能力。<br>
+                    支持智能问答、文档分析、图像生成、代码编写、头脑风暴等多种场景。<br>
+                    响应速度快、准确率高，已成为国内最受欢迎的AI助手之一。
+                </p>
+                <a href="https://www.doubao.com/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://www.kimi.com/" target="_blank">
+                    <img src="images/kimi.jpg" alt="Kimi">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">Kimi</h2>
+                <p class="tool-description">
+                    Kimi 是 Moonshot AI 推出的超长上下文大模型，支持 200K 超长无损上下文。<br>
+                    擅长处理长文档、深度分析、复杂推理和多轮对话。<br>
+                    特别适合科研、法律、阅读长篇小说等需要深度理解的场景。
+                </p>
+                <a href="https://www.kimi.com/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://yuanbao.tencent.com" target="_blank">
+                    <img src="images/tengxun.jpg" alt="腾讯元宝">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">腾讯元宝</h2>
+                <p class="tool-description">
+                    腾讯元宝是腾讯推出的一站式AI助手，深度整合微信生态。<br>
+                    支持文档总结、会议纪要、智能写作、图片生成等功能。<br>
+                    与微信、QQ、企业微信无缝联动，办公效率大幅提升。
+                </p>
+                <a href="https://yuanbao.tencent.com" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://wenxin.baidu.com/" target="_blank">
+                    <img src="images/wenxinyiyan.png" alt="文心一言">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">文心一言</h2>
+                <p class="tool-description">
+                    百度推出的文心一言是国内最早的大语言模型之一，基于飞桨深度学习平台。<br>
+                    支持多轮对话、内容创作、逻辑推理、代码生成等。<br>
+                    深度整合百度搜索，可实时获取最新信息。
+                </p>
+                <a href="https://wenxin.baidu.com/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://www.coze.cn/" target="_blank">
+                    <img src="images/coze.png" alt="扣子（Coze）">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">扣子（Coze）</h2>
+                <p class="tool-description">
+                    字节跳动推出的AI Bot开发平台，无需编程即可创建智能助手。<br>
+                    支持接入多种知识库、插件和API，可定制专属AI机器人。<br>
+                    适合企业客服、内容运营、教育培训等场景。
+                </p>
+                <a href="https://www.coze.cn/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://www.jimengai.com/" target="_blank">
+                    <img src="images/jimeng.webp" alt="即梦AI">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">即梦AI</h2>
+                <p class="tool-description">
+                    字节跳动推出的AI图像生成工具，中文理解能力极强。<br>
+                    支持文生图、图生图、局部重绘、扩展画布等高级功能。<br>
+                    生成速度快，风格多样，特别适合设计师和内容创作者。
+                </p>
+                <a href="https://www.jimengai.com/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://tongyi.aliyun.com/" target="_blank">
+                    <img src="images/tongyi.png" alt="通义千问">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">通义千问</h2>
+                <p class="tool-description">
+                    阿里云推出的大模型AI助手，具备强大的逻辑推理和多模态能力。<br>
+                    支持代码生成、数据分析、商业写作、图像理解等。<br>
+                    深度整合阿里生态，适合企业和开发者使用。
+                </p>
+                <a href="https://tongyi.aliyun.com/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="mailto:zxqs1014@163.com?subject=Hello%20again">联系我们</a>
+                <a href="#">版权所有</a>
+                <a href="helpcenter.html">帮助中心</a>
+                <a href="#">隐私政策</a>
+            </div>
+            <div class="copyright">
+                Copyright &copy; 鲁ICP备202431216081 鲁公安备110202431216081
+            </div>
+        </div>
+    </div>
+</body>
+</html>

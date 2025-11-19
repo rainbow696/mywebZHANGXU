@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI搜索引擎详情 - AI工具导航</title>
+    <style>
+        /* 基础样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+        }
+        
+        body {
+            background-color: #f8fafc;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+        }
+        
+        /* 头部样式 */
+        .header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .nav a {
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.15);
+            transition: all 0.3s ease;
+        }
+        
+        .nav a:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+        
+        /* 主要内容区域 */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+        
+        .search-engine-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .search-engine-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card-image {
+            flex: 0 0 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            background: #f8fafc;
+        }
+        
+        .card-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        
+        .search-engine-card:hover .card-image img {
+            transform: scale(1.05);
+        }
+        
+        .card-content {
+            flex: 1;
+            padding: 1.5rem;
+        }
+        
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: #1e40af;
+        }
+        
+        .card-description {
+            color: #4b5563;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+        }
+        
+        .card-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(59, 130, 246, 0.3);
+        }
+        
+        .card-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(59, 130, 246, 0.4);
+        }
+        
+        /* 页脚样式 */
+        .footer {
+            background: #1e293b;
+            color: #cbd5e1;
+            padding: 2rem 0;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 1rem 0;
+        }
+        
+        .footer-links a {
+            color: #cbd5e1;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: #60a5fa;
+        }
+        
+        .copyright {
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #94a3b8;
+        }
+        
+        /* 分隔线样式 */
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #d1d5db, transparent);
+            margin: 2rem 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- 页面头部 -->
+    <header class="header">
+        <h1>AI搜索引擎详情</h1>
+        <nav class="nav">
+            <a href="index.html">返回首页</a>
+            <a href="index.html#hot">热门推荐</a>
+            <a href="index.html#work">AI办公工具</a>
+            <a href="index.html#video">AI视频工具</a>
+            <a href="#search-engine">AI搜索引擎</a>
+        </nav>
+    </header>
+
+    <!-- 主要内容区域 -->
+    <main class="container">
+        <!-- 必应AI -->
+        <section class="search-engine-card" id="bing">
+            <div class="card-image">
+                <a href=" https://www.bing.com" target="_blank">
+                    <img src="/images/bing.jpg" alt="必应ai">
+                </a>
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">必应AI</h2>
+                <p class="card-description">
+                    微软推出的全球领先AI搜索引擎，集成GPT-4与DALL·E 3模型。<br>
+                    支持自然语言对话搜索、实时生成图文答案、引用来源、创作文章与图像。<br>
+                    特别适合深度研究、学术查证、创意灵感获取，是ChatGPT之外的最佳AI搜索入口。
+                </p>
+                <a href=" https://www.bing.com" target="_blank" class="card-button">立即使用</a>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 夸克AI搜索 -->
+        <section class="search-engine-card" id="quark">
+            <div class="card-image">
+                <a href="https://www.quark.cn" target="_blank">
+                    <img src="/images/kuake.jpg" alt="夸克AI">
+                </a>
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">夸克AI搜索</h2>
+                <p class="card-description">
+                    阿里旗下新一代AI搜索浏览器，深度融合大模型与搜索技术。<br>
+                    支持一问多答、思维导图总结、文档对比、学习计划生成等智能功能。<br>
+                    专为学生、职场人士设计，助力高效学习与信息提炼。
+                </p>
+                <a href="https://www.quark.cn" target="_blank" class="card-button">立即使用</a>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 百度AI探索版 -->
+        <section class="search-engine-card" id="baidu">
+            <div class="card-image">
+                <a href="https://think.baidu.com/" target="_blank">
+                    <img src="/images/baiduai.jpg" alt="baiduai">
+                </a>
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">百度AI探索版</h2>
+                <p class="card-description">
+                    百度推出的实验性AI搜索产品，结合文心大模型与百度搜索生态。<br>
+                    支持多轮复杂问答、实时热点解读、数据可视化、代码运行等高级能力。<br>
+                    适合技术开发者、数据分析师、时事评论员等专业用户。
+                </p>
+                <a href="https://think.baidu.com/" target="_blank" class="card-button">立即使用</a>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 纳米搜索 -->
+        <section class="search-engine-card" id="nami">
+            <div class="card-image">
+                <a href="https://www.nano.org" target="_blank">
+                    <img src="/images/namiai.jpeg" alt="纳米搜索">
+                </a>
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">纳米搜索</h2>
+                <p class="card-description">
+                    国内新兴AI原生搜索引擎，专注"答案即服务"理念。<br>
+                    输入问题直接给出结构化答案，支持表格、清单、对比分析等格式。<br>
+                    强调隐私保护、无广告干扰，适合追求高效、干净搜索体验的用户。
+                </p>
+                <a href="https://www.nano.org" target="_blank" class="card-button">立即使用</a>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- 秘塔搜索 -->
+        <section class="search-engine-card" id="mita">
+            <div class="card-image">
+                <a href=" https://metaso.cn" target="_blank">
+                    <img src="/images/mitaai.jpg" alt="秘塔搜索">
+                </a>
+            </div>
+            <div class="card-content">
+                <h2 class="card-title">秘塔搜索</h2>
+                <p class="card-description">
+                    专注学术与技术领域的AI搜索引擎，支持PDF论文直接对话。<br>
+                    可上传文档提问、提取关键信息、生成文献综述、翻译外文资料。<br>
+                    深受科研人员、学生、工程师喜爱，是AI时代的"学术谷歌"。
+                </p>
+                <a href=" https://metaso.cn" target="_blank" class="card-button">立即使用</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="mailto:zxqs1014@163.com?subject=Hello%20again">联系我们</a>
+                <a href="#">版权所有</a>
+                <a href="helpcenter.html">帮助中心</a>
+                <a href="#">隐私政策</a>
+            </div>
+            <div class="copyright">
+                Copyright &copy;鲁ICP备202431216081&nbsp;鲁公安备110202431216081
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

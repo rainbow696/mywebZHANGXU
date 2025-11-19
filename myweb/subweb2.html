@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI办公工具详情 - AI工具导航</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #e0f7fa, #bbdefb);
+            padding: 25px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1565c0;
+            margin-bottom: 20px;
+        }
+        
+        .nav {
+            text-align: center;
+            margin-top: 15px;
+        }
+        
+        .nav a {
+            display: inline-block;
+            margin: 0 15px;
+            color: #1976d2;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+        
+        .nav a:hover {
+            background-color: rgba(25, 118, 210, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+        
+        .tool-card {
+            display: flex;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 30px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .tool-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tool-image {
+            flex: 0 0 220px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f5f9ff;
+        }
+        
+        .tool-image img {
+            width: 180px;
+            height: 180px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+        
+        .tool-content {
+            flex: 1;
+            padding: 25px;
+        }
+        
+        .tool-title {
+            font-size: 1.5rem;
+            color: #1976d2;
+            margin-bottom: 15px;
+        }
+        
+        .tool-description {
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+        
+        .tool-link {
+            display: inline-block;
+            background: linear-gradient(to right, #2196f3, #1976d2);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        
+        .tool-link:hover {
+            background: linear-gradient(to right, #1976d2, #1565c0);
+            box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #e0f7fa, #bbdefb);
+            padding: 25px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .footer-links {
+            margin: 15px 0;
+        }
+        
+        .footer-links a {
+            color: #1976d2;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: #0d47a1;
+            text-decoration: underline;
+        }
+        
+        .copyright {
+            color: #555;
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>AI办公工具详情</h1>
+        <div class="nav">
+            <a href="index.html">返回首页</a>
+            <a href="index.html#hot">热门推荐</a>
+            <a href="#work">AI办公工具</a>
+            <a href="index.html#video">AI视频工具</a>
+            <a href="index.html#search-engine">AI搜索引擎</a>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://fanyi.baidu.com/" target="_blank">
+                    <img src="images/baidufanyi.png" alt="百度翻译">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">百度翻译</h2>
+                <p class="tool-description">
+                    百度翻译是全球领先的AI翻译平台，支持200+语种互译。<br>
+                    采用神经网络翻译技术（NMT），结合行业模型，提供文档翻译、实时语音翻译、拍照翻译等功能。<br>
+                    准确度高、语义流畅，广泛应用于外贸、学习、旅行场景。
+                </p>
+                <a href="https://fanyi.baidu.com/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://sight.youdao.com/" target="_blank">
+                    <img src="images/wangyijianwai.webp" alt="网易见外">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">网易见外</h2>
+                <p class="tool-description">
+                    网易有道推出的AI同传与会议转写平台，支持视频会议实时翻译与字幕生成。<br>
+                    覆盖中英日韩等多语种，识别准确率高达98%，支持多人发言人分离。<br>
+                    适用于跨国会议、在线教育、国际直播等场景。
+                </p>
+                <a href="https://sight.youdao.com/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://meeting.iflyrec.com/" target="_blank">
+                    <img src="images/xunfeihuiyi.png" alt="讯飞会议">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">讯飞会议</h2>
+                <p class="tool-description">
+                    科大讯飞推出的智能会议解决方案，集成全球顶尖语音识别与转写技术。<br>
+                    支持实时语音转写、翻译、纪要生成、角色标注，准确率达95%以上。<br>
+                    适用于政府、企业、法院等高标准会议记录需求。
+                </p>
+                <a href="https://meeting.iflyrec.com/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://cloud.yoo-ai.com/" target="_blank">
+                    <img src="images/qingyuntu.jpg" alt="轻云图">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">轻云图</h2>
+                <p class="tool-description">
+                    一款AI智能制图工具，输入文字即可一键生成专业流程图、思维导图、组织架构图等。<br>
+                    支持团队协作、模板库、导出PDF/PNG，风格自动适配。<br>
+                    极大提升汇报、项目管理、教学设计效率。
+                </p>
+                <a href="https://cloud.yoo-ai.com/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+        
+        <div class="tool-card">
+            <div class="tool-image">
+                <a href="https://wj.qq.com/" target="_blank">
+                    <img src="images/Tencentwenjuan.webp" alt="腾讯问卷">
+                </a>
+            </div>
+            <div class="tool-content">
+                <h2 class="tool-title">腾讯问卷</h2>
+                <p class="tool-description">
+                    腾讯出品的专业在线问卷调研平台，内置AI智能设计助手。<br>
+                    可自动生成问卷题目、逻辑跳转、数据分析报告，支持微信小程序一键发布。<br>
+                    广泛用于市场调研、满意度调查、活动报名等场景。
+                </p>
+                <a href="https://wj.qq.com/" target="_blank" class="tool-link">立即使用</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="mailto:zxqs1014@163.com?subject=Hello%20again">联系我们</a>
+                <a href="#">版权所有</a>
+                <a href="helpcenter.html">帮助中心</a>
+                <a href="#">隐私政策</a>
+            </div>
+            <div class="copyright">
+                Copyright &copy; 鲁ICP备202431216081 鲁公安备110202431216081
+            </div>
+        </div>
+    </div>
+</body>
+</html>
